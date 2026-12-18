@@ -71,63 +71,6 @@ export async function generateMetadata({
   };
 }
 
-function buildJsonLd(locale: string, messages: any) {
-  const attraction = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    '@id': `${SITE.baseUrl}/#attraction`,
-    name: SITE.fullName,
-    alternateName: [SITE.shortName, SITE.fullNameMt, `${SITE.fullName}, ${SITE.city}`],
-    description: `Comprehensive visitor guide to ${SITE.fullName} in ${SITE.city}, ${SITE.country}.`,
-    url: SITE.baseUrl,
-    image: [`${SITE.baseUrl}${SITE.heroImage}`],
-    isAccessibleForFree: true,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: SITE.streetAddress,
-      addressLocality: SITE.city,
-      addressRegion: SITE.stateProvince,
-      postalCode: SITE.postalCode,
-      addressCountry: SITE.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: SITE.latitude,
-      longitude: SITE.longitude,
-    },
-    hasMap: SITE.mapsShareUrl,
-    sameAs: [SITE.mapsShareUrl, SITE.govtTourismUrl],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: SITE.rating,
-      reviewCount: SITE.reviewCount,
-      bestRating: 5,
-    },
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '00:00',
-      closes: '23:59',
-    },
-  };
-
-  const faqItems = (messages?.faq?.items || []) as Array<{ question: string; answer: string }>;
-  const faqPage = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
-
-  return [attraction, faqPage];
-}
-
 export default async function LocaleLayout({
   children,
   params,
@@ -143,7 +86,6 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const jsonLd = buildJsonLd(locale, messages);
 
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale} suppressHydrationWarning>
@@ -168,13 +110,6 @@ export default async function LocaleLayout({
             `,
           }}
         />
-        {jsonLd.map((data, i) => (
-          <script
-            key={i}
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
-          />
-        ))}
       </head>
       <body className="min-h-screen">
         <NextIntlClientProvider messages={messages}>

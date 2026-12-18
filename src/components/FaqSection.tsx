@@ -1,11 +1,10 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations } from 'next-intl';
+import type { FaqItem } from '@/components/FountainStructuredData';
 
-export default function FaqSection() {
+export default function FaqSection({ items }: { items: FaqItem[] }) {
   const t = useTranslations('faq');
-  const messages = useMessages() as any;
-  const items = [...messages.faq.visitQuestions, ...messages.faq.items] as Array<{ question: string; answer: string }>;
 
   return (
     <section id="faq" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>

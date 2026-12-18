@@ -1,5 +1,5 @@
 import type { Metadata, ResolvingMetadata } from 'next';
-import { setRequestLocale } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -15,6 +15,7 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import MapEmbed from '@/components/MapEmbed';
 import EntityOverview from '@/components/EntityOverview';
+import FountainStructuredData from '@/components/FountainStructuredData';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import WeatherSection from '@/components/WeatherSection';
@@ -51,9 +52,12 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const { faq } = await getMessages();
+  const faqItems = [...faq.visitQuestions, ...faq.items];
 
   return (
     <>
+      <FountainStructuredData items={faqItems} coordinates={{ latitude: 35.8956343, longitude: 14.5082892 }} />
       <Header />
       <main>
         <Hero />
@@ -78,7 +82,7 @@ export default async function HomePage({
         <FacilitiesSection />
         <Reviews />
         <MapEmbed />
-        <FaqSection />
+        <FaqSection items={faqItems} />
         <SourcesSection />
       </main>
       <Footer explicitLocale />
