@@ -1,4 +1,8 @@
 {
+  "homeMeta": {
+    "title": "马耳他海神喷泉｜建造历史与瓦莱塔公交总站位置",
+    "description": "海神喷泉在弗洛里亚纳的瓦莱塔城门外，紧邻公交总站。了解如何从车站找到喷泉、回程怎样认站台，以及老照片里的青铜柱为何消失。"
+  },
   "meta": {
     "title": "海神喷泉 瓦莱塔 — 免费24小时游客指南、历史与拍照攻略",
     "description": "马耳他瓦莱塔城门外的海神喷泉免费全天开放。了解历史、最佳拍照点、夜间灯光、周边景点与交通方式，规划你的行程。"
@@ -21,8 +25,8 @@
     "mapsLink": "https://maps.app.goo.gl/Fm5kTdRDa9nBYwtY6"
   },
   "intro": {
-    "title": "探索海神喷泉",
-    "description": "海神喷泉 (Tritons’ Fountain) 是马耳他最著名的地标之一，位于首都瓦莱塔城门外的弗洛里亚纳广场。这座宏伟的青铜喷泉建于1959年，由雕塑家文森特·阿帕普设计，三个海神托起巨大的水盆，象征着马耳他与海洋的深厚渊源。",
+    "title": "海神喷泉在哪里？",
+    "description": "公交车上写着 Valletta，地图却显示 Il-Furjana，两者都对。海神喷泉位于弗洛里亚纳（Floriana）的特里同广场，就在瓦莱塔城门外。认准三尊共同托起宽大水盘的青铜像。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
@@ -47,7 +51,7 @@
       {
         "id": "history",
         "title": "历史背景",
-        "content": "海神喷泉建于1959年，由马耳他著名雕塑家文森特·阿帕普 (Vincent Apap) 和绘图员维克多·阿纳斯塔西 (Victor Anastasi) 共同设计。喷泉的建设是为了装饰新建的巴士总站，并很快成为马耳他独立和国家认同的象征之一。"
+        "content": "喷泉于 1959 年 5 月落成。在此之前，这片广场先后迎来过马车、有轨电车和公交车。"
       },
       {
         "id": "layout",
@@ -108,13 +112,13 @@
   "transport": {
     "title": "交通指南",
     "fromCenter": "从瓦莱塔市中心",
-    "fromCenterDesc": "出瓦莱塔城门步行仅需1分钟即可到达喷泉广场。",
+    "fromCenterDesc": "走出城门，认准三尊青铜像上方的宽大水盘。",
     "fromStation": "从公交总站",
-    "fromStationDesc": "瓦莱塔主要公交总站紧邻喷泉，几乎所有前往首都的公交车都在此停靠。",
+    "fromStationDesc": "站台就在广场旁，请从下车点附近的人行横道过街。",
     "fromAirport": "从机场",
-    "fromAirportDesc": "可乘坐机场大巴直达瓦莱塔公交总站。",
+    "fromAirportDesc": "按出行日期在马耳他公交官网查询前往 Valletta 的班次，上车前再核对车头显示的目的地。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "马耳他全国各地的公交线路均有前往瓦莱塔总站的班次。",
+    "publicTransportDesc": "除了线路号，还要核对行驶方向。",
     "walking": "步行",
     "walkingDesc": "广场宽阔平坦，非常适合步行前往瓦莱塔城门。",
     "driving": "自驾",
@@ -330,15 +334,15 @@
     "text": "海神喷泉 (Tritons’ Fountain) 是马耳他重要的地标性公共纪念碑。该建筑由相关市政部门及历史遗产机构进行日常维护与管理，确保其作为国家象征的完好状态。"
   },
   "entity": {
-    "aboutHeading": "关于海神喷泉",
-    "aboutText": "欢迎来到海神喷泉 (Tritons’ Fountain)，它被广泛认为是核心的 Tritons Fountain。海神喷泉位于马耳他弗洛里亚纳的中心地带，是游客进入历史悠久的首都瓦莱塔的主要门户。",
+    "aboutHeading": "先有公交总站，后有喷泉",
+    "aboutText": "1959 年 5 月喷泉落成前，这片广场就已用作公交总站。老照片里，巴士绕着喷泉行驶。如今广场留给行人，公交站台设在广场旁。",
     "breadcrumbRoot": "海神喷泉",
-    "locationHeading": "海神喷泉在弗洛里亚纳的位置与游览方式",
-    "locationText": "海神喷泉位于瓦莱塔城门外的开放公共广场，地处弗洛里亚纳 (Il-Furjana)，马耳他。广场宽敞平坦，全天候免费开放，是前往首都游览的便捷第一站。",
-    "landmarksHeading": "海神喷泉周边的地标与景点",
-    "landmarksText": "游览海神喷泉时，游客可以轻松探索周边的历史地标与景点，包括瓦莱塔城门 (Valletta City Gate) 和圣约翰大教堂 (St. John’s Co-Cathedral)。",
-    "historyHeading": "海神喷泉的历史与意义",
-    "historyText": "海神喷泉由马耳他雕塑家文森特·阿帕普设计，于 1959 年落成，迅速成为马耳他独立与国家认同的象征，如今守护着瓦莱塔联合国教科文组织世界遗产老城的入口。",
+    "locationHeading": "从公交总站找喷泉",
+    "locationText": "乘车时认准瓦莱塔公交总站（Valletta Bus Terminal）。下车后沿人行通道朝 City Gate 方向走，进城前的开阔广场上就是喷泉。",
+    "landmarksHeading": "回程怎样找站台",
+    "landmarksText": "先在发车信息牌上核对线路号和终点，再按站台编号找对应的站牌。来时的下车点可能服务于另一条线路。",
+    "historyHeading": "谁设计了海神喷泉？",
+    "historyText": "1953 年，马耳他为公交总站的喷泉征集设计方案。雕塑家文森特·阿帕普（Vincent Apap）制作三尊海神像的石膏模型，维克托·阿纳斯塔西（Victor Anastasi）设计石灰华基座和水力系统。",
     "officialPortalPrefix": "如需官方更新与地区旅游信息，请访问",
     "officialPortalLabel": "马耳他官方旅游门户"
   },
@@ -353,17 +357,56 @@
       { "question": "海神喷泉附近有什么可看的？", "answer": "喷泉旁即是瓦莱塔城门，步行不远便可到达圣约翰大教堂、上巴拉卡花园以及瓦莱塔的共和国广场。" },
       { "question": "海神喷泉与瓦莱塔附近有海滩吗？", "answer": "瓦莱塔是设防古城，海岸多为岩岸而非沙滩。想游泳的话，最近的是斯利马（Sliema）海滨与 Exiles Bay（渡轮或步行横渡港口即达）；更大型的沙滩如圣朱利安斯、梅利哈（Mellieħa）与 Golden Bay 需乘巴士前往。" },
       { "question": "什么时候最适合游览和拍摄海神喷泉？", "answer": "广场开阔无遮挡，黄金时刻与蓝调时刻的暖光打在青铜 Triton 上最为动人；日落后喷泉灯光亮起、水面倒影，是夜景拍摄的好时机。早晨人流最少。" }
+    ],
+    "visitQuestions": [
+      {
+        "question": "回程能在原下车点上车吗？",
+        "answer": "先查发车信息牌。用线路号和行驶方向确认班次，再对照站台编号，给换站台留出时间。"
+      },
+      {
+        "question": "为什么资料里同时出现 1959 和 2018 年？",
+        "answer": "喷泉于 1959 年 5 月落成。2018 年 1 月 12 日的仪式庆祝喷泉和广场修复完工。"
+      },
+      {
+        "question": "老照片里的中央铜柱去哪了？",
+        "answer": "1978 年水盘坍塌后，维修人员在 1986 年加装铜柱。后来内部支架替代了铜柱，三尊海神像之间的空间重新敞开。"
+      }
     ]
   },
   "sources": {
-    "title": "资料来源与官方参考",
-    "subtitle": "关于海神喷泉与马耳他的权威政府与遗产参考。",
+    "title": "资料来源与延伸阅读",
+    "subtitle": "马耳他海神喷泉｜建造历史与瓦莱塔公交总站位置",
     "items": [
-      { "label": "马耳他政府", "url": "https://www.gov.mt/", "desc": "马耳他政府的官方门户。" },
-      { "label": "Visit Malta（官方旅游局）", "url": "https://www.visitmalta.com/en/", "desc": "马耳他国家旅游局的官方游客信息。" },
-      { "label": "弗洛里亚纳地方政府", "url": "https://localgovernment.gov.mt/", "desc": "弗洛里亚纳地区的市政与地方议会服务。" },
-      { "label": "文化遗产监督局", "url": "https://schmalta.mt/", "desc": "负责保护马耳他文化遗产的国家机构。" },
-      { "label": "规划局", "url": "https://www.pa.org.mt/", "desc": "负责马耳他规划与发展的主管机构。" }
+      {
+        "label": "Fonderia Artistica Ferdinando Marinelli",
+        "url": "https://www.fonderiamarinelli.it/en/malta-fashion-tritons-fountain/",
+        "desc": "谁设计了海神喷泉？"
+      },
+      {
+        "label": "Malta Public Transport",
+        "url": "https://www.publictransport.com.mt/busterminalaroundmalta/",
+        "desc": "瓦莱塔公交总站"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/project-to-restore-triton-fountain-hits-a-big-snag.607949",
+        "desc": "设计与水盘坍塌"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/back-home-tritons-are-brought-back-to-valletta-fountain.655800",
+        "desc": "青铜雕塑修复"
+      },
+      {
+        "label": "CE Installations",
+        "url": "https://ceinstallations.com.mt/portfolio-item/tritoni/",
+        "desc": "揭幕仪式"
+      },
+      {
+        "label": "TVMnews",
+        "url": "https://tvmnews.mt/en/news/watch-what-happened-to-the-column-which-was-in-the-middle-of-triton-fountain/",
+        "desc": "老照片里为什么多了一根柱子？"
+      }
     ]
   },
   "facilities": {
@@ -440,20 +483,64 @@
   },
   "transportGuide": {
     "title": "前往海神喷泉——分步攻略",
-    "subtitle": "喷泉就位于瓦莱塔公交总站旁、城门外侧。",
-    "airport": { "name": "从马耳他国际机场（MLA）", "steps": ["乘坐直达机场巴士（X4 路）前往瓦莱塔总站，约 40 分钟。", "出租车与网约车约 20–25 分钟可达。", "出站后穿过主广场步行约 1 分钟即到喷泉。"] },
-    "public": { "name": "乘公共巴士", "steps": ["马耳他几乎所有线路都终到瓦莱塔公交总站。", "上车前请购买 tallinja 卡或使用非接触支付。", "步出总站，喷泉便是映入眼帘的第一道景观。"] },
-    "taxi": { "name": "出租车 / 网约车", "steps": ["持证白色出租车与网约车可送至城门。", "告诉司机“瓦莱塔城门”或“Tritons Fountain”。", "广场边缘设有专门的落客点。"] },
-    "parking": { "name": "自驾与停车", "steps": ["驾车进入瓦莱塔受限；请停在城外的公共停车场（MCP / Mateo Falcón）。", "从停车场步行片刻即到广场。", "高峰时段避免在弗洛里亚纳路边停车。"] }
+    "subtitle": "广场在弗洛里亚纳，查公交时请输入 Valletta。",
+    "airport": {
+      "name": "从机场出发",
+      "steps": [
+        "选择开往 Valletta 的班次。",
+        "按出行日期核对停靠站。",
+        "上车前确认车头显示的目的地。"
+      ]
+    },
+    "public": {
+      "name": "回程怎样找站台",
+      "steps": [
+        "到站时记下站牌编号。",
+        "回程先在发车信息牌上找到所乘线路。",
+        "按标示前往对应站台。"
+      ]
+    },
+    "taxi": {
+      "name": "出租车 / 网约车",
+      "steps": [
+        "持证白色出租车与网约车可送至城门。",
+        "告诉司机“瓦莱塔城门”或“Tritons Fountain”。",
+        "广场边缘设有专门的落客点。"
+      ]
+    },
+    "parking": {
+      "name": "自驾与停车",
+      "steps": [
+        "驾车进入瓦莱塔受限；请停在城外的公共停车场（MCP / Mateo Falcón）。",
+        "从停车场步行片刻即到广场。",
+        "高峰时段避免在弗洛里亚纳路边停车。"
+      ]
+    }
   },
   "stories": {
     "title": "故事、象征与遗产",
     "subtitle": "青铜与流水之外，喷泉承载着马耳他数十年的集体记忆。",
     "items": [
-      { "id": "myth", "title": "神话中的 Triton", "content": "在希腊神话中，Triton 是人身鱼尾的海之信使神。雕塑家文森特·阿帕普让三位 Triton 共同托起巨大的贝壳形水盆——呼应马耳他与地中海历久弥新的羁绊。" },
-      { "id": "independence", "title": "独立的象征", "content": "喷泉于 1959 年揭幕，正值马耳他迈向自治、并于 1964 年完全独立之际。对许多马耳他人而言，它成为国家认同的标志。" },
-      { "id": "gate", "title": "城门的守护者", "content": "数十年来，喷泉始终是现代城市与瓦莱塔设防老城之间的门槛；瓦莱塔自 1980 年起即为联合国教科文组织世界遗产。" },
-      { "id": "restore", "title": "2017–2018 年修复", "content": "一次全面修复清除了数十年的污垢、修复了青铜，并将广场交还行人——这一变化至今仍为当地人所津津乐道。" }
+      {
+        "id": "myth",
+        "title": "神话中的 Triton",
+        "content": "在希腊神话中，Triton 是人身鱼尾的海之信使神。雕塑家文森特·阿帕普让三位 Triton 共同托起巨大的贝壳形水盆——呼应马耳他与地中海历久弥新的羁绊。"
+      },
+      {
+        "id": "basin",
+        "title": "老照片里为什么多了一根柱子？",
+        "content": "1978 年，上层水盘坍塌。1986 年重新装回水盘时，维修人员在三尊海神像之间加了一根青铜柱，分担水盘的重量。"
+      },
+      {
+        "id": "gate",
+        "title": "城门的守护者",
+        "content": "数十年来，喷泉始终是现代城市与瓦莱塔设防老城之间的门槛；瓦莱塔自 1980 年起即为联合国教科文组织世界遗产。"
+      },
+      {
+        "id": "restore",
+        "title": "从水盘下看修复的痕迹",
+        "content": "2017 至 2018 年修复期间，内部支架取代了中央铜柱。从水盘边缘下方望去，三尊雕像之间重新透出天光。修复后的喷泉与广场于 2018 年 1 月 12 日举行揭幕仪式。"
+      }
     ]
   }
 }

@@ -5,7 +5,7 @@ import { useTranslations, useMessages } from 'next-intl';
 export default function FaqSection() {
   const t = useTranslations('faq');
   const messages = useMessages() as any;
-  const items = (messages?.faq?.items || []) as Array<{ question: string; answer: string }>;
+  const items = [...messages.faq.visitQuestions, ...messages.faq.items] as Array<{ question: string; answer: string }>;
 
   return (
     <section id="faq" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>

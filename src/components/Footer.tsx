@@ -1,9 +1,9 @@
 import { useTranslations, useLocale } from 'next-intl';
 
-export default function Footer() {
+export default function Footer({ explicitLocale = false }: { explicitLocale?: boolean }) {
   const t = useTranslations('footer');
   const locale = useLocale();
-  const prefix = locale === 'en' ? '' : `/${locale}`;
+  const prefix = !explicitLocale && locale === 'en' ? '' : `/${locale}`;
 
   return (
     <footer

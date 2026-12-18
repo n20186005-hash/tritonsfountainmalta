@@ -1,4 +1,8 @@
 {
+  "homeMeta": {
+    "title": "Il-Funtana tat-Tritoni f’Malta | L-istorja u t-terminus tal-Belt",
+    "description": "Sib il-Funtana tat-Tritoni fil-Furjana, ħdejn it-terminus tal-Belt Valletta. Skopri min iddisinjaha u għaliex fir-ritratti l-qodma tidher kolonna."
+  },
   "meta": {
     "title": "Il-Funtana tat-Tritoni Valletta — Gwida b'xejn 24/7, Storja u Ritratti",
     "description": "Żur b'xejn u 24/7 il-Funtana tat-Tritoni ħdejn id-Daħla tal-Belt, Valletta, Malta. Storja, l-aħjar ritratti, tidwil bil-lejl, x'arak u kif wasal."
@@ -21,8 +25,8 @@
     "mapsLink": "https://maps.app.goo.gl/Fm5kTdRDa9nBYwtY6"
   },
   "intro": {
-    "title": "Skopri l-Funtana tat-Tritoni",
-    "description": "Il-Funtana tat-Tritoni hija waħda mill-aktar postijiet familjari famużi f'Malta, li tinsab fil-pjazza barra d-Daħla tal-Belt tal-Belt Valletta, fil-Furjana. Din il-funtana tal-bronż magnifika, mibnija fl-1959 u ddisinjata mill-iskultur Vincent Apap, fiha tliet Tritoni mitoloġiċi li jżommu baċin enormi, li jissimbolizza r-rabta profonda ta' Malta mal-baħar.",
+    "title": "Fejn tinsab il-Funtana tat-Tritoni?",
+    "description": "Fuq il-karozza tal-linja tara Valletta u fuq il-mappa ssib Il-Furjana? Qiegħed fil-post it-tajjeb. Il-Funtana tat-Tritoni tinsab fi Pjazza Tritoni fil-Furjana, eżatt barra Bieb il-Belt. Fittex it-tliet figuri tal-bronż li flimkien jerfgħu ħawt kbir.",
     "visitGuide": {
       "title": "Għajnuniet għaż-Żjara",
       "items": [
@@ -47,7 +51,7 @@
       {
         "id": "history",
         "title": "Sfond Storiku",
-        "content": "Il-Funtana tat-Tritoni nbniet fl-1959, iddisinjata mill-iskultur Malti rinomat Vincent Apap u d-draughtsman Victor Anastasi. Inbniet biex iżżejjen it-terminus il-ġdid tal-karozzi tal-linja u malajr saret simbolu tal-indipendenza u l-identità nazzjonali ta' Malta."
+        "content": "Il-funtana tlestiet f’Mejju tal-1959. Qabel dan, il-pjazza kienet diġà laqgħet il-karozzini, it-trammijiet u l-karozzi tal-linja."
       },
       {
         "id": "layout",
@@ -108,13 +112,13 @@
   "transport": {
     "title": "Kif tasal Hawn",
     "fromCenter": "Miċ-Ċentru tal-Belt Valletta",
-    "fromCenterDesc": "Mixja ta' minuta biss barra d-Daħla tal-Belt biex tasal fil-pjazza tal-funtana.",
+    "fromCenterDesc": "Barra Bieb il-Belt fittex il-ħawt kbir fuq it-tliet figuri tal-bronż.",
     "fromStation": "Mit-Terminus tal-Karozzi tal-Linja",
-    "fromStationDesc": "It-terminus ewlieni tal-karozzi tal-linja tal-Belt Valletta huwa maġenb il-funtana.",
+    "fromStationDesc": "Il-waqfiet jinsabu ħdejn il-pjazza. Uża l-eqreb passaġġ għall-qsim tat-triq.",
     "fromAirport": "Mill-Ajruport",
-    "fromAirportDesc": "Xarabanks diretti mill-ajruport huma disponibbli għat-terminus tal-Belt Valletta.",
+    "fromAirportDesc": "Iċċekkja ma’ Malta Public Transport liema servizzi jmorru l-Belt dakinhar tal-vjaġġ. Ara d-destinazzjoni fuq il-karozza tal-linja qabel titla’.",
     "publicTransport": "Trasport Pubbliku",
-    "publicTransportDesc": "Ir-rotot tal-karozzi tal-linja minn madwar Malta għandhom servizzi għat-terminus tal-Belt Valletta.",
+    "publicTransportDesc": "Iċċekkja d-direzzjoni kif ukoll in-numru tar-rotta.",
     "walking": "Mixi",
     "walkingDesc": "Il-pjazza hija wiesgħa u ċatta, u tagħmilha adattata ħafna għall-mixi.",
     "driving": "Sewqan",
@@ -330,15 +334,15 @@
     "text": "Il-Funtana tat-Tritoni hija għeliem sinifikanti u monument pubbliku f'Malta. L-istruttura tinżamm u tiġi ġestita ta' rutina mid-dipartimenti muniċipali u l-awtoritajiet tal-wirt rilevanti biex tiġi żgurata l-kundizzjoni verġni tagħha bħala simbolu nazzjonali."
   },
   "entity": {
-    "aboutHeading": "Dwar il-Funtana tat-Tritoni",
-    "aboutText": "Merħba fil-Funtana tat-Tritoni, rikonoxxuta b'mod wiesa' bħala l-Funtana tat-Tritoni ċentrali. Tinsab fi ħdan il-Furjana, Malta, u hija d-daħla prinċipali għall-viżitaturi li jidħlu fil-belt kapitali storika tal-Belt Valletta.",
+    "aboutHeading": "Il-funtana u t-terminus",
+    "aboutText": "Il-pjazza kienet diġà sservi ta’ terminus meta tlestiet il-funtana f’Mejju tal-1959. F’ritratti qodma jidhru l-karozzi tal-linja jduru mal-funtana. Illum il-pjazza hi għall-mixi u l-waqfiet jinsabu maġenbha.",
     "breadcrumbRoot": "Il-Funtana tat-Tritoni",
-    "locationHeading": "Post u Kif Iżżur il-Funtana tat-Tritoni fil-Furjana",
-    "locationText": "Il-Funtana tat-Tritoni tinsab fi pjazza pubblika miftuħa eżatt barra d-Daħla tal-Belt tal-Belt Valletta, fil-Furjana (Il-Furjana), Malta. Il-pjazza hija wiesgħa, ċatta, u miftuħa b'xejn f'kull ħin.",
-    "landmarksHeading": "Monumenti u Attrazzjonijiet Madwar il-Funtana tat-Tritoni",
-    "landmarksText": "Meta tiżżur il-Funtana tat-Tritoni, il-viżitaturi jistgħu jesploraw faċilment il-monumenti storici tal-madwar, inkluż id-Daħla tal-Belt Valletta u l-Kattedral ta' San Ġwann.",
-    "historyHeading": "Storja u Sinifikat tal-Funtana tat-Tritoni",
-    "historyText": "Ddisinjata mill-iskultur Malti Vincent Apap u mtlesta fl-1959, il-Funtana tat-Tritoni saret malajr simbolu tal-indipendenza u l-identità nazzjonali ta' Malta, u llum tħares id-daħla lejn iċ-ċentru storiku tal-Belt Valletta, li huwa Sit ta' Wirt Dinji tal-UNESCO.",
+    "locationHeading": "Bil-karozza tal-linja",
+    "locationText": "Agħżel Valletta Bus Terminal bħala d-destinazzjoni. Meta tinżel, segwi t-tabelli għal min ikun miexi lejn Bieb il-Belt. Il-funtana tinsab fil-pjazza qabel id-daħla.",
+    "landmarksHeading": "Kif issib il-waqfa għar-ritorn",
+    "landmarksText": "Fittex in-numru tar-rotta u d-destinazzjoni fuq it-tabella tat-tluq. Qabbel il-kodiċi tal-waqfa ma’ dak fuq it-tabella tal-waqfa. Minn fejn inżilt tista’ titlaq rotta oħra.",
+    "historyHeading": "Min iddisinja l-funtana?",
+    "historyText": "Fl-1953 tħabbret kompetizzjoni għad-disinn ta’ funtana fit-terminus. L-iskultur Vincent Apap għamel il-mudell tat-tliet Tritoni fil-ġibs. Victor Anastasi ddisinja l-bażi tat-travertin u s-sistema idrawlika.",
     "officialPortalPrefix": "Għal aġġornamenti uffiċjali u informazzjoni dwar it-turiżmu, żur il-",
     "officialPortalLabel": "Portalu Uffiċjali tat-Turiżmu ta' Malta"
   },
@@ -353,17 +357,56 @@
       { "question": "X'hemm x'nara ħdejn il-Funtana tat-Tritoni?", "answer": "Ħdejha hemm id-Daħla tal-Belt Valletta, u fi triq qasira hemm il-Kattedral ta' San Ġwann, il-Ġonna ta' Barrakka ta' Fuq, u Pjazza Reppubblika fil-Belt Valletta." },
       { "question": "Hemm bajjiet ħdejn il-Funtana tat-Tritoni u Valletta?", "answer": "Valletta hija belt iffurtifikata b'kosta rokkjusa, mhux bajjiet tar-ramel. Biex tgħum, l-eqreb postijiet huma l-xatt ta' Sliema u Exiles Bay (trajġġit qasir jew mixja lejn in-naħa l-oħra tal-port); bajjiet ikbar tar-ramel bħal St. Julian's, Mellieħa u Golden Bay jintlaħqu bil-karozza tal-linja." },
       { "question": "X'hu l-aħjar ħin biex iżżur u tirtokka l-Funtana tat-Tritoni?", "answer": "Il-pjazza mhijiex imdawra; l-ora tal-ġebla u l-ora blu jagħtu l-iktar dawl sħun fuq it-Tritoni tal-bronż, filwaqt li wara n-nofs in-nhar il-fontana tidwil u tirrifletti fl-ilma — idea għar-ritratti bil-lejl. Is-sbħijiet huma l-iktar kwiet." }
+    ],
+    "visitQuestions": [
+      {
+        "question": "Għar-ritorn nista’ nitla’ minn fejn inżilt?",
+        "answer": "L-ewwel ara n-numru tar-rotta u d-destinazzjoni finali fuq it-tabella tat-tluq. Sib il-kodiċi tal-waqfa u ħalli ħin biex timxi sa hemm."
+      },
+      {
+        "question": "Għaliex jissemmew kemm l-1959 kif ukoll l-2018?",
+        "answer": "Il-funtana tlestiet f’Mejju tal-1959. Iċ-ċerimonja tat-12 ta’ Jannar 2018 immarkat it-tmiem tar-restawr tal-funtana u tal-pjazza."
+      },
+      {
+        "question": "X’sar mill-kolonna li tidher fir-ritratti l-qodma?",
+        "answer": "Żdiedet fl-1986 wara li fl-1978 waqa’ l-ħawt. Struttura interna ħadet postha u l-ispazju bejn it-Tritoni reġa’ nfetaħ."
+      }
     ]
   },
   "sources": {
-    "title": "Sorsi u Referenzi Uffiċjali",
-    "subtitle": "Referenzi awtorevoli governattivi u tal-wirt għall-Funtana tat-Tritoni u Malta.",
+    "title": "Sorsi u aktar tagħrif",
+    "subtitle": "Il-Funtana tat-Tritoni f’Malta | L-istorja u t-terminus tal-Belt",
     "items": [
-      { "label": "Gvern ta' Malta", "url": "https://www.gov.mt/", "desc": "Il-portal uffiċjali tal-Gvern ta' Malta." },
-      { "label": "Visit Malta (Bord Uffiċjali tat-Turiżmu)", "url": "https://www.visitmalta.com/en/", "desc": "L-informazzjoni uffiċjali għall-viżitaturi tal-awtorità nazionali tat-turiżmu ta' Malta." },
-      { "label": "Kunsill Lokali tal-Furjana", "url": "https://localgovernment.gov.mt/", "desc": "Servizzi municipali u tal-kunsill lokali għaż-żona tal-Furjana." },
-      { "label": "Sovrintendenza tal-Patrimonju Kulturali", "url": "https://schmalta.mt/", "desc": "L-awtorità nazzjonali ta' Malta responsabbli għall-protezzjoni tal-patrimonju kulturali." },
-      { "label": "Awtorità tal-Ippjanar", "url": "https://www.pa.org.mt/", "desc": "L-awtorità li tirregola l-ippjanar u l-iżvilupp f'Malta." }
+      {
+        "label": "Fonderia Artistica Ferdinando Marinelli",
+        "url": "https://www.fonderiamarinelli.it/en/malta-fashion-tritons-fountain/",
+        "desc": "Min iddisinja l-funtana?"
+      },
+      {
+        "label": "Malta Public Transport",
+        "url": "https://www.publictransport.com.mt/busterminalaroundmalta/",
+        "desc": "It-terminus tal-Belt"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/project-to-restore-triton-fountain-hits-a-big-snag.607949",
+        "desc": "Id-disinn u l-waqgħa tal-ħawt"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/back-home-tritons-are-brought-back-to-valletta-fountain.655800",
+        "desc": "Ir-restawr tal-bronż"
+      },
+      {
+        "label": "CE Installations",
+        "url": "https://ceinstallations.com.mt/portfolio-item/tritoni/",
+        "desc": "L-inawgurazzjoni"
+      },
+      {
+        "label": "TVMnews",
+        "url": "https://tvmnews.mt/en/news/watch-what-happened-to-the-column-which-was-in-the-middle-of-triton-fountain/",
+        "desc": "Għaliex tidher kolonna fir-ritratti l-qodma?"
+      }
     ]
   },
   "facilities": {
@@ -440,20 +483,64 @@
   },
   "transportGuide": {
     "title": "Kif Wasal fil-Funtana tat-Tritoni — Pass pass",
-    "subtitle": "Il-fontana tinsab eżatt fit-terminal tal-karozzi tal-linja ta' Belt Valletta, eżatt barra l-Bieb tal-Belt.",
-    "airport": { "name": "Mill-Ajruport Internazzjonali ta' Malta (MLA)", "steps": ["Ħu l-karozza tal-linja diretta tal-ajruport (rotta X4) għat-terminal ta' Belt Valletta — madwar 40 minuta.", "Taxi u apps ta' ride-hailing jagħmlu l-istess triq f'madwar 20–25 minuta.", "Mit-terminal, il-fontana hija miexi ta' 1 minuta mill-pjazza prinċipali."] },
-    "public": { "name": "Bil-Karozza tal-Linja", "steps": ["Kważi kull rotta f'Malta tispiċċa fit-terminal ta' Belt Valletta.", "Ixtri tallinja card jew uża ħlas mingħajr kontatt qabel tizbogħ.", "Il-fontana hija l-ewwel ħaġa li tar meta tidħol fil-pjazza."] },
-    "taxi": { "name": "Bil-Taxi / Ride-Hailing", "steps": ["Taxi bajdħa liċenzjati u servizzi bl-app jistgħu jaħtlewk fil-Bieb tal-Belt.", "Staqsi lis-sewwieq 'Bieb Belt Valletta' jew 'Tritons Fountain'.", "Hemm punt ta' tniżżil iddisinjat fit-tarf tal-pjazza."] },
-    "parking": { "name": "Bil-Karozza u Parkeġġ", "steps": ["Issuq ġewwa Belt Valletta hu ristrett; ipparkja f'parkeġġ pubbliku barra s-swar (MCP / Mateo Falcón).", "Mit-parkeġġ hija mixja qasira sal-pjazza.", "Evita l-parkeġġ fit-triq f'Il-Furjana fil-ħinijiet ta' quċċata."] }
+    "subtitle": "Il-pjazza tinsab il-Furjana. Biex tara l-ħinijiet fittex Valletta.",
+    "airport": {
+      "name": "Mill-ajruport",
+      "steps": [
+        "Agħżel servizz lejn il-Belt.",
+        "Ara fejn jieqaf dakinhar tal-vjaġġ.",
+        "Ikkonferma d-destinazzjoni qabel titla’."
+      ]
+    },
+    "public": {
+      "name": "Kif issib il-waqfa għar-ritorn",
+      "steps": [
+        "Ħu nota tal-kodiċi tal-waqfa meta tinżel.",
+        "Fittex ir-rotta tar-ritorn fuq it-tabella tat-tluq.",
+        "Segwi t-tabelli sal-waqfa indikata."
+      ]
+    },
+    "taxi": {
+      "name": "Bil-Taxi / Ride-Hailing",
+      "steps": [
+        "Taxi bajdħa liċenzjati u servizzi bl-app jistgħu jaħtlewk fil-Bieb tal-Belt.",
+        "Staqsi lis-sewwieq 'Bieb Belt Valletta' jew 'Tritons Fountain'.",
+        "Hemm punt ta' tniżżil iddisinjat fit-tarf tal-pjazza."
+      ]
+    },
+    "parking": {
+      "name": "Bil-Karozza u Parkeġġ",
+      "steps": [
+        "Issuq ġewwa Belt Valletta hu ristrett; ipparkja f'parkeġġ pubbliku barra s-swar (MCP / Mateo Falcón).",
+        "Mit-parkeġġ hija mixja qasira sal-pjazza.",
+        "Evita l-parkeġġ fit-triq f'Il-Furjana fil-ħinijiet ta' quċċata."
+      ]
+    }
   },
   "stories": {
     "title": "Stejjer, Simboliżmu u Patrimonju",
     "subtitle": "Lil hinn mill-bronż u l-ilma, il-fontana fiha għexieren ta' snin ta' memorja Maltija.",
     "items": [
-      { "id": "myth", "title": "It-Tritoni tal-Mit", "content": "Fil-mitoloġija Griega, it-Tritoni kienu divinitajiet messaġġieri tal-baħar, b'ġisem ta' ħuta u bejnna ta' bniedem. L-iskultur Vincent Apap immaġina tlieta li jolqotu baskija kbira f'għamla qoxra — ġieħ għall-rabta twila ta' Malta mal-Mediterran." },
-      { "id": "independence", "title": "Simbolu ta' Indipendenza", "content": "Inkitbet fl-1959, il-fontana spuntew hekk kif Malta leħqet lejn l-awto-gvern u, wara, l-indipendenza sħiħa fl-1964. Għal ħafna Maltin saret emblema tal-identità nazzjonali." },
-      { "id": "gate", "title": "Ragħaj tal-Bieb tal-Belt", "content": "Għal ġenerazzjonijiet, il-fontana kienet il-limitu bejn il-belt moderna u l-belt iffortifikata ta' Belt Valletta, Sit ta' Wirt Dinji tal-UNESCO mill-1980." },
-      { "id": "restore", "title": "Ir-Restawr 2017–2018", "content": "Restawr sħiħ neħħa għexieren ta' snin ta' ħmieġ, sewwa l-bronż, u restitwixxa l-pjazza lill-persuni pedoni — bidla li l-lokal jitkellmu dwarha għadha." }
+      {
+        "id": "myth",
+        "title": "It-Tritoni tal-Mit",
+        "content": "Fil-mitoloġija Griega, it-Tritoni kienu divinitajiet messaġġieri tal-baħar, b'ġisem ta' ħuta u bejnna ta' bniedem. L-iskultur Vincent Apap immaġina tlieta li jolqotu baskija kbira f'għamla qoxra — ġieħ għall-rabta twila ta' Malta mal-Mediterran."
+      },
+      {
+        "id": "basin",
+        "title": "Għaliex tidher kolonna fir-ritratti l-qodma?",
+        "content": "Fl-1978 waqa’ l-ħawt ta’ fuq. Meta reġgħu poġġewh f’postu fl-1986, żiedu kolonna tal-bronż bejn it-tliet figuri biex terfa’ parti mit-toqol tiegħu."
+      },
+      {
+        "id": "gate",
+        "title": "Ragħaj tal-Bieb tal-Belt",
+        "content": "Għal ġenerazzjonijiet, il-fontana kienet il-limitu bejn il-belt moderna u l-belt iffortifikata ta' Belt Valletta, Sit ta' Wirt Dinji tal-UNESCO mill-1980."
+      },
+      {
+        "id": "restore",
+        "title": "L-ispazju bejn it-Tritoni",
+        "content": "Waqt ir-restawr tal-2017 u l-2018, struttura interna ħadet post il-kolonna tan-nofs. Taħt ix-xifer tal-ħawt tista’ terġa’ tara s-sema bejn il-figuri. Il-funtana u l-pjazza ġew inawgurati wara r-restawr fit-12 ta’ Jannar 2018."
+      }
     ]
   }
 }

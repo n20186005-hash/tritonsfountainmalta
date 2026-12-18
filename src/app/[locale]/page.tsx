@@ -1,3 +1,4 @@
+import type { Metadata, ResolvingMetadata } from 'next';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -28,6 +29,20 @@ import NearbyExplore from '@/components/NearbyExplore';
 
 // Render per-request so the weather module always shows fresh conditions.
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata(
+  { params }: { params: Promise<{ locale: string }> },
+  parent: ResolvingMetadata,
+): Promise<Metadata> {
+  const { locale } = await params;
+  const { homeMeta } = (await import(`@/messages/${locale}.json`)).default;
+  const inherited = await parent;
+  return {
+    ...homeMeta,
+    openGraph: { ...inherited.openGraph, ...homeMeta },
+    twitter: { ...inherited.twitter, ...homeMeta },
+  };
+}
 
 export default async function HomePage({
   params,
@@ -66,7 +81,7 @@ export default async function HomePage({
         <FaqSection />
         <SourcesSection />
       </main>
-      <Footer />
+      <Footer explicitLocale />
     </>
   );
 }

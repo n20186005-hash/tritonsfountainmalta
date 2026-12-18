@@ -1,4 +1,8 @@
 {
+  "homeMeta": {
+    "title": "Fuente de los Tritones en Malta | Historia y autobuses de La Valeta",
+    "description": "Localiza la Fuente de los Tritones en Floriana, junto a la terminal de La Valeta. Descubre quién la diseñó y por qué aparece una columna en las fotos antiguas."
+  },
   "meta": {
     "title": "Tritons’ Fountain Valletta — Guía gratuita 24/7, historia y fotos",
     "description": "Planifica tu visita gratuita a Tritons’ Fountain junto a la Puerta de la Ciudad de Valletta, Malta. Abierto 24/7. Historia, los mejores lugares para fotos, iluminación nocturna, qué ver cerca y cómo llegar."
@@ -21,8 +25,8 @@
     "mapsLink": "https://maps.app.goo.gl/Fm5kTdRDa9nBYwtY6"
   },
   "intro": {
-    "title": "Descubre Tritons’ Fountain",
-    "description": "Tritons’ Fountain es uno de los monumentos más famosos de Malta, situado en la plaza exterior de la Puerta de la Ciudad de Valletta, en Floriana. Esta magnífica fuente de bronce, construida en 1959 y diseñada por el escultor Vincent Apap, presenta tres tritones mitológicos sosteniendo una gran cuenca, simbolizando la profunda conexión de Malta con el mar.",
+    "title": "¿Dónde está la Fuente de los Tritones?",
+    "description": "Si el autobús indica Valletta y el mapa dice Il-Furjana, vas bien. La Fuente de los Tritones está en Floriana, en la plaza de los Tritones, justo fuera de la puerta de La Valeta. Busca las tres figuras de bronce que sostienen una sola pila ancha.",
     "visitGuide": {
       "title": "Consejos de visita",
       "items": [
@@ -47,7 +51,7 @@
       {
         "id": "history",
         "title": "Antecedentes históricos",
-        "content": "Tritons’ Fountain se construyó en 1959, diseñada por el reconocido escultor maltés Vincent Apap y el dibujante Victor Anastasi. Se erigió para decorar la nueva terminal de autobuses y pronto se convirtió en un símbolo de la independencia y la identidad nacional de Malta."
+        "content": "La fuente se terminó en mayo de 1959. Por la plaza ya habían pasado carruajes de caballos, tranvías y autobuses."
       },
       {
         "id": "layout",
@@ -108,13 +112,13 @@
   "transport": {
     "title": "Cómo llegar",
     "fromCenter": "Desde el centro de Valletta",
-    "fromCenterDesc": "Solo 1 minuto a pie desde la Puerta de la Ciudad de Valletta hasta la plaza de la fuente.",
+    "fromCenterDesc": "Al salir por City Gate busca la gran pila sobre las tres figuras de bronce.",
     "fromStation": "Desde la terminal de autobuses",
-    "fromStationDesc": "La terminal principal de autobuses de Valletta está junto a la fuente, donde paran casi todos los autobuses a la capital.",
+    "fromStationDesc": "Las paradas están junto a la plaza. Usa el paso de peatones más cercano.",
     "fromAirport": "Desde el aeropuerto",
-    "fromAirportDesc": "Hay autobuses directos del aeropuerto a la terminal de autobuses de Valletta.",
+    "fromAirportDesc": "Consulta en Malta Public Transport los servicios a Valletta para el día de tu viaje. Comprueba el destino del autobús antes de subir.",
     "publicTransport": "Transporte público",
-    "publicTransportDesc": "Las líneas de autobús de toda Malta tienen servicios a la terminal de Valletta.",
+    "publicTransportDesc": "Comprueba el sentido de la marcha además del número de línea.",
     "walking": "A pie",
     "walkingDesc": "La plaza es amplia y llana, muy adecuada para caminar hasta la Puerta de la Ciudad.",
     "driving": "En coche",
@@ -330,15 +334,15 @@
     "text": "Tritons’ Fountain es un monumento y hito público importante en Malta. La estructura es mantenida y gestionada rutinariamente por los departamentos municipales pertinentes y las autoridades de patrimonio para garantizar su estado prístino como símbolo nacional."
   },
   "entity": {
-    "aboutHeading": "Sobre Tritons’ Fountain",
-    "aboutText": "Bienvenido a Tritons’ Fountain, ampliamente reconocida como la fuente central de Tritons. Ubicada en el corazón de Floriana, Malta, este hito es la puerta principal de entrada para los viajeros que llegan a la histórica capital de Valletta.",
+    "aboutHeading": "La fuente y la terminal de autobuses",
+    "aboutText": "La plaza ya servía de terminal cuando se terminó la fuente en mayo de 1959. En las fotos antiguas se ven autobuses rodeando el monumento. Hoy la plaza es peatonal y las paradas están al lado.",
     "breadcrumbRoot": "Fuente de los Tritones",
-    "locationHeading": "Ubicación y cómo visitar Tritons’ Fountain en Floriana",
-    "locationText": "Tritons’ Fountain se encuentra en una plaza pública abierta justo frente a la Puerta de la Ciudad de Valletta, en Floriana (Il-Furjana), Malta. La plaza es amplia, llana y de visita gratuita las 24 horas, lo que la convierte en una primera parada fácil en cualquier viaje a la capital.",
-    "landmarksHeading": "Monumentos y atracciones cerca de Tritons’ Fountain",
-    "landmarksText": "Al visitar Tritons’ Fountain, los viajeros pueden explorar fácilmente monumentos históricos y puntos de interés de los alrededores, incluyendo la Puerta de la Ciudad de Valletta y la Catedral de San Juan.",
-    "historyHeading": "Historia y significado de Tritons’ Fountain",
-    "historyText": "Diseñada por el escultor maltés Vincent Apap y completada en 1959, Tritons’ Fountain se convirtió rápidamente en un símbolo de la independencia y la identidad nacional de Malta, y hoy en día sirve de entrada al casco antiguo de Valletta, declarado Patrimonio de la Humanidad por la UNESCO.",
+    "locationHeading": "Cómo llegar en autobús",
+    "locationText": "Elige Valletta Bus Terminal como destino. Al bajar, sigue las indicaciones para peatones hacia City Gate. La fuente está en la explanada antes de la entrada.",
+    "landmarksHeading": "Cómo encontrar la parada de vuelta",
+    "landmarksText": "Busca la línea y el destino en el panel de salidas y compara el código del andén con el de la señal de la parada. La parada de llegada puede corresponder a otra línea.",
+    "historyHeading": "¿Quién diseñó la fuente?",
+    "historyText": "En 1953 Malta convocó un concurso para construir una fuente en la terminal. El escultor Vincent Apap modeló los tres tritones en yeso. Victor Anastasi diseñó la base de travertino y el sistema hidráulico.",
     "officialPortalPrefix": "Para actualizaciones oficiales e información turística regional, visita el",
     "officialPortalLabel": "Portal Oficial de Turismo de Malta"
   },
@@ -353,17 +357,56 @@
       { "question": "¿Qué hay para ver cerca de Tritons’ Fountain?", "answer": "Justo al lado se encuentra la Puerta de la Ciudad de Valletta, y a pocos minutos a pie están la Catedral de San Juan, los Upper Barrakka Gardens y la Plaza de la República en Valletta." },
       { "question": "¿Hay playas cerca de Tritons’ Fountain y Valletta?", "answer": "Valletta es una ciudad fortificada con una costa rocosa en lugar de playas de arena. Para nadar, los puntos más cercanos son el paseo marítimo de Sliema y la Exiles Bay (un corto transbordador o paseo a pie cruzando el puerto), mientras que playas de arena más grandes como St. Julian’s, Mellieħa y Golden Bay se encuentran a un trayecto en autobús." },
       { "question": "¿Cuál es la mejor época para visitar y fotografiar Tritons’ Fountain?", "answer": "La plaza está a cielo abierto, por lo que la hora dorada y la hora azul dan la luz más cálida sobre los tritones de bronce, mientras que tras la puesta del sol la fuente se ilumina y refleja, ideal para la fotografía nocturna. Las mañanas son las más tranquilas." }
+    ],
+    "visitQuestions": [
+      {
+        "question": "¿Puedo volver desde la misma parada donde bajé?",
+        "answer": "Comprueba la línea y el destino final en el panel de salidas. Busca el código del andén y reserva tiempo para cambiar de parada."
+      },
+      {
+        "question": "¿Por qué aparecen las fechas de 1959 y 2018?",
+        "answer": "La fuente se terminó en mayo de 1959. La ceremonia del 12 de enero de 2018 celebró la restauración de la fuente y la plaza."
+      },
+      {
+        "question": "¿Qué pasó con la columna de las fotos antiguas?",
+        "answer": "Se añadió en 1986 tras la caída de la pila en 1978. Un soporte interno la sustituyó y dejó libre el espacio entre los tritones."
+      }
     ]
   },
   "sources": {
-    "title": "Fuentes y referencias oficiales",
-    "subtitle": "Referencias gubernamentales y de patrimonio autorizadas para Tritons’ Fountain y Malta.",
+    "title": "Fuentes y lecturas",
+    "subtitle": "Fuente de los Tritones en Malta | Historia y autobuses de La Valeta",
     "items": [
-      { "label": "Government of Malta", "url": "https://www.gov.mt/", "desc": "El portal oficial del Gobierno de Malta." },
-      { "label": "Visit Malta (Official Tourism Board)", "url": "https://www.visitmalta.com/en/", "desc": "La información oficial de visitantes de la autoridad turística nacional para Malta." },
-      { "label": "Floriana Local Council", "url": "https://localgovernment.gov.mt/", "desc": "Consejo local y servicios municipales para la zona de Floriana." },
-      { "label": "Superintendence of Cultural Heritage", "url": "https://schmalta.mt/", "desc": "El organismo nacional de Malta responsable de la protección del patrimonio cultural." },
-      { "label": "Planning Authority", "url": "https://www.pa.org.mt/", "desc": "La autoridad que regula la planificación y el desarrollo en Malta." }
+      {
+        "label": "Fonderia Artistica Ferdinando Marinelli",
+        "url": "https://www.fonderiamarinelli.it/en/malta-fashion-tritons-fountain/",
+        "desc": "¿Quién diseñó la fuente?"
+      },
+      {
+        "label": "Malta Public Transport",
+        "url": "https://www.publictransport.com.mt/busterminalaroundmalta/",
+        "desc": "Terminal de La Valeta"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/project-to-restore-triton-fountain-hits-a-big-snag.607949",
+        "desc": "Diseño y derrumbe"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/back-home-tritons-are-brought-back-to-valletta-fountain.655800",
+        "desc": "Restauración del bronce"
+      },
+      {
+        "label": "CE Installations",
+        "url": "https://ceinstallations.com.mt/portfolio-item/tritoni/",
+        "desc": "Inauguración"
+      },
+      {
+        "label": "TVMnews",
+        "url": "https://tvmnews.mt/en/news/watch-what-happened-to-the-column-which-was-in-the-middle-of-triton-fountain/",
+        "desc": "¿Por qué aparece una columna en las fotos antiguas?"
+      }
     ]
   },
   "facilities": {
@@ -440,20 +483,64 @@
   },
   "transportGuide": {
     "title": "Cómo llegar a Tritons’ Fountain — paso a paso",
-    "subtitle": "La fuente está justo en la terminal de autobuses de Valletta, fuera de la Puerta de la Ciudad.",
-    "airport": { "name": "Desde el Aeropuerto Internacional de Malta (MLA)", "steps": ["Toma el autobús directo del aeropuerto (línea X4) a la terminal de Valletta: unos 40 minutos.", "Los taxis y las apps de transporte cubren el mismo trayecto en unos 20–25 minutos.", "Desde la terminal, la fuente está a 1 minuto a pie cruzando la plaza principal."] },
-    "public": { "name": "En autobús público", "steps": ["Casi todas las líneas de Malta terminan en la terminal de autobuses de Valletta.", "Compra una tarjeta tallinja o usa pago sin contacto antes de subir.", "La fuente es lo primero que ves al salir a la plaza."] },
-    "taxi": { "name": "En taxi / transporte por app", "steps": ["Los taxis blancos autorizados y los servicios por app pueden dejarte en la Puerta de la Ciudad.", "Pide al conductor \"Valletta City Gate\" o \"Tritons Fountain\".", "Hay un punto de descenso designado al borde de la plaza."] },
-    "parking": { "name": "En coche y estacionamiento", "steps": ["La entrada en coche a Valletta está restringida; aparca en un parking público fuera de las murallas (MCP / Mateo Falcón).", "Desde el parking hay un corto paseo hasta la plaza.", "Evita aparcar en la calle en Floriana en horas punta."] }
+    "subtitle": "La plaza está en Floriana. Para consultar horarios busca Valletta.",
+    "airport": {
+      "name": "Desde el aeropuerto",
+      "steps": [
+        "Elige un servicio a Valletta.",
+        "Consulta las paradas previstas para el día del viaje.",
+        "Confirma el destino antes de subir."
+      ]
+    },
+    "public": {
+      "name": "Cómo encontrar la parada de vuelta",
+      "steps": [
+        "Anota el código de la parada de llegada.",
+        "Busca la línea de vuelta en el panel de salidas.",
+        "Sigue las señales hasta el andén indicado."
+      ]
+    },
+    "taxi": {
+      "name": "En taxi / transporte por app",
+      "steps": [
+        "Los taxis blancos autorizados y los servicios por app pueden dejarte en la Puerta de la Ciudad.",
+        "Pide al conductor \"Valletta City Gate\" o \"Tritons Fountain\".",
+        "Hay un punto de descenso designado al borde de la plaza."
+      ]
+    },
+    "parking": {
+      "name": "En coche y estacionamiento",
+      "steps": [
+        "La entrada en coche a Valletta está restringida; aparca en un parking público fuera de las murallas (MCP / Mateo Falcón).",
+        "Desde el parking hay un corto paseo hasta la plaza.",
+        "Evita aparcar en la calle en Floriana en horas punta."
+      ]
+    }
   },
   "stories": {
     "title": "Historias, simbolismo y patrimonio",
     "subtitle": "Más allá del bronce y el agua, la fuente lleva décadas de memoria maltesa.",
     "items": [
-      { "id": "myth", "title": "Los tritones de la mitología", "content": "En la mitología griega, los tritones eran dioses mensajeros del mar con cuerpo de pez y torso de hombre. El escultor Vincent Apap imaginó a tres de ellos levantando una gran cuenca en forma de concha, un guiño a la duradera conexión de Malta con el Mediterráneo." },
-      { "id": "independence", "title": "Un símbolo de independencia", "content": "Inaugurada en 1959, la fuente surgió cuando Malta avanzaba hacia el autogobierno y, más tarde, a la plena independencia en 1964. Para muchos malteses se convirtió en un emblema de identidad nacional." },
-      { "id": "gate", "title": "Guardián de la Puerta de la Ciudad", "content": "Durante generaciones, la fuente ha sido el umbral entre la ciudad moderna y la ciudad vieja fortificada de Valletta, Patrimonio de la Humanidad de la UNESCO desde 1980." },
-      { "id": "restore", "title": "La restauración 2017–2018", "content": "Una restauración integral eliminó décadas de suciedad, reparó el bronce y devolvió la plaza a los peatones, una transformación de la que los lugareños todavía hablan." }
+      {
+        "id": "myth",
+        "title": "Los tritones de la mitología",
+        "content": "En la mitología griega, los tritones eran dioses mensajeros del mar con cuerpo de pez y torso de hombre. El escultor Vincent Apap imaginó a tres de ellos levantando una gran cuenca en forma de concha, un guiño a la duradera conexión de Malta con el Mediterráneo."
+      },
+      {
+        "id": "basin",
+        "title": "¿Por qué aparece una columna en las fotos antiguas?",
+        "content": "La pila superior se desplomó en 1978. En 1986, al volver a colocarla, se añadió una columna de bronce entre las figuras para soportar parte de su peso."
+      },
+      {
+        "id": "gate",
+        "title": "Guardián de la Puerta de la Ciudad",
+        "content": "Durante generaciones, la fuente ha sido el umbral entre la ciudad moderna y la ciudad vieja fortificada de Valletta, Patrimonio de la Humanidad de la UNESCO desde 1980."
+      },
+      {
+        "id": "restore",
+        "title": "El espacio entre los tritones",
+        "content": "Durante la restauración de 2017 y 2018, una estructura interna sustituyó a la columna central. Bajo el borde de la pila vuelve a verse el cielo entre las figuras. La fuente y la plaza restauradas se inauguraron el 12 de enero de 2018."
+      }
     ]
   }
 }

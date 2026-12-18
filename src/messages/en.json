@@ -1,4 +1,8 @@
 {
+  "homeMeta": {
+    "title": "Triton Fountain, Malta | History and Valletta Bus Terminus",
+    "description": "Find Tritons’ Fountain beside Valletta bus terminus in Floriana. Learn who designed the fountain and why a bronze column appears in older photos."
+  },
   "meta": {
     "title": "Triton Fountain Valletta, Malta | Maps, Photos & Visitor Guide",
     "description": "Visit Tritons’ Fountain (Triton Fountain) beside Valletta City Gate in Floriana, Malta. Find the exact map location, free square access, history, photos and bus directions."
@@ -21,8 +25,8 @@
     "mapsLink": "https://maps.app.goo.gl/Fm5kTdRDa9nBYwtY6"
   },
   "intro": {
-    "title": "Discover Tritons’ Fountain",
-    "description": "Tritons’ Fountain is one of Malta's most famous landmarks, located in the square outside the City Gate of Valletta, in Floriana. This magnificent bronze fountain, built in 1959 and designed by sculptor Vincent Apap, features three mythological Tritons holding up a massive basin, symbolizing Malta's deep connection with the sea.",
+    "title": "Where is Tritons’ Fountain?",
+    "description": "If your bus says Valletta but your map says Il-Furjana, you’re in the right area. Tritons’ Fountain stands in Triton Square in Floriana, just outside Valletta’s City Gate. Look for three bronze figures lifting a single broad basin.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -47,7 +51,7 @@
       {
         "id": "history",
         "title": "Historical Background",
-        "content": "Tritons’ Fountain was constructed in 1959, designed by renowned Maltese sculptor Vincent Apap and draughtsman Victor Anastasi. It was built to decorate the newly constructed bus terminus and quickly became a symbol of Malta's independence and national identity."
+        "content": "May 1959 marked the completion of the fountain. The square had already served horse-drawn transport, trams and buses."
       },
       {
         "id": "layout",
@@ -108,13 +112,13 @@
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Valletta City Center",
-    "fromCenterDesc": "Just a 1-minute walk outside the Valletta City Gate to reach the fountain square.",
+    "fromCenterDesc": "Outside City Gate, look for the broad basin above three bronze figures.",
     "fromStation": "From Bus Terminus",
-    "fromStationDesc": "Valletta's main bus terminus is adjacent to the fountain, where almost all buses to the capital stop.",
+    "fromStationDesc": "The stands are beside the square. Use the pedestrian crossing closest to your stop.",
     "fromAirport": "From Airport",
-    "fromAirportDesc": "Direct airport buses are available to the Valletta bus terminus.",
+    "fromAirportDesc": "Check Malta Public Transport for a service to Valletta on your travel date. Confirm the destination on the bus before boarding.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Bus routes from all over Malta have services to the Valletta terminus.",
+    "publicTransportDesc": "Check the direction as well as the route number.",
     "walking": "Walking",
     "walkingDesc": "The square is wide and flat, making it very suitable for walking to the City Gate.",
     "driving": "Driving",
@@ -330,15 +334,15 @@
     "text": "Tritons’ Fountain is a significant landmark and public monument in Malta. The structure is routinely maintained and managed by relevant municipal departments and heritage authorities to ensure its pristine condition as a national symbol."
   },
   "entity": {
-    "aboutHeading": "About Tritons’ Fountain",
-    "aboutText": "Welcome to Tritons’ Fountain, widely recognized as the central Tritons Fountain. Located in the heart of Floriana, Malta, this landmark is the main gateway for travelers entering the historic capital of Valletta.",
+    "aboutHeading": "The fountain and the bus terminus",
+    "aboutText": "The square served as a bus terminus long before the fountain was finished in May 1959. Older photographs show buses circling the monument. Today the square is pedestrian space and the bus stands are nearby.",
     "breadcrumbRoot": "Tritons’ Fountain",
-    "locationHeading": "Location & How to Visit Tritons Fountain in Floriana",
-    "locationText": "Tritons’ Fountain stands in an open public square just outside the City Gate of Valletta, in Floriana (Il-Furjana), Malta. The square is spacious, flat, and free to visit around the clock, making it an easy first stop on any trip to the capital.",
-    "landmarksHeading": "Landmarks & Attractions Around Tritons Fountain",
-    "landmarksText": "When visiting Tritons’ Fountain, visitors can easily explore surrounding historical landmarks and points of interest, including the Valletta City Gate and St. John’s Co-Cathedral.",
-    "historyHeading": "History & Significance of Tritons’ Fountain",
-    "historyText": "Designed by Maltese sculptor Vincent Apap and completed in 1959, Tritons’ Fountain quickly became a symbol of Malta’s independence and national identity, and today anchors the entrance to Valletta’s UNESCO-listed old town.",
+    "locationHeading": "Arriving by bus",
+    "locationText": "Choose Valletta Bus Terminal as your destination. From your arrival stop, follow the pedestrian signs towards City Gate. The fountain is in the open square before the entrance.",
+    "landmarksHeading": "Finding your return bus",
+    "landmarksText": "For the return trip, look up your route and destination on the departure board, then match the stand code to the sign at the stop. The place where you got off may serve a different route.",
+    "historyHeading": "Who made the fountain?",
+    "historyText": "In 1953 Malta held a competition for a fountain at the bus terminus. Sculptor Vincent Apap modelled the three Tritons in plaster. Victor Anastasi designed the travertine base and the hydraulic system.",
     "officialPortalPrefix": "For official updates and regional tourism information, visit the",
     "officialPortalLabel": "Malta Official Tourism Portal"
   },
@@ -353,17 +357,56 @@
       { "question": "What is there to see near Tritons’ Fountain?", "answer": "Right beside it is the Valletta City Gate, and within a short walk are St. John’s Co-Cathedral, the Upper Barrakka Gardens, and Republic Square in Valletta." },
       { "question": "Are there beaches near Tritons’ Fountain and Valletta?", "answer": "Valletta is a fortified city with a rocky coastline rather than sandy beaches. For swimming, the closest spots are the Sliema waterfront and Exiles Bay (a short ferry or walk across the harbour), with larger sandy beaches such as St. Julian’s, Mellieħa and Golden Bay a bus ride away." },
       { "question": "When is the best time to visit and photograph Tritons’ Fountain?", "answer": "The square faces open sky, so golden hour and blue hour give the warmest light on the bronze Tritons, while after sunset the fountain is illuminated and reflective — ideal for night photography. Mornings are the quietest." }
+    ],
+    "visitQuestions": [
+      {
+        "question": "Can I board my return bus where I got off?",
+        "answer": "Check the departure board first. Find your route number and final destination, then follow the stand code. Allow time to change stands."
+      },
+      {
+        "question": "Why do both 1959 and 2018 appear in its history?",
+        "answer": "The fountain was completed in May 1959. The ceremony on 12 January 2018 marked the completion of the restoration of the fountain and square."
+      },
+      {
+        "question": "What happened to the pillar in older photos?",
+        "answer": "It was added in 1986 after the basin collapsed in 1978. An internal support now does its job, leaving an open space between the Tritons."
+      }
     ]
   },
   "sources": {
-    "title": "Sources & Official References",
-    "subtitle": "Authoritative government and heritage references for Tritons’ Fountain and Malta.",
+    "title": "Sources and further reading",
+    "subtitle": "Triton Fountain, Malta | History and Valletta Bus Terminus",
     "items": [
-      { "label": "Government of Malta", "url": "https://www.gov.mt/", "desc": "The official portal of the Government of Malta." },
-      { "label": "Visit Malta (Official Tourism Board)", "url": "https://www.visitmalta.com/en/", "desc": "The national tourism authority’s official visitor information for Malta." },
-      { "label": "Floriana Local Council", "url": "https://localgovernment.gov.mt/", "desc": "Local council and municipal services for the Floriana area." },
-      { "label": "Superintendence of Cultural Heritage", "url": "https://schmalta.mt/", "desc": "Malta’s national body responsible for the protection of cultural heritage." },
-      { "label": "Planning Authority", "url": "https://www.pa.org.mt/", "desc": "The authority regulating planning and development in Malta." }
+      {
+        "label": "Fonderia Artistica Ferdinando Marinelli",
+        "url": "https://www.fonderiamarinelli.it/en/malta-fashion-tritons-fountain/",
+        "desc": "Who made the fountain?"
+      },
+      {
+        "label": "Malta Public Transport",
+        "url": "https://www.publictransport.com.mt/busterminalaroundmalta/",
+        "desc": "Valletta bus terminal"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/project-to-restore-triton-fountain-hits-a-big-snag.607949",
+        "desc": "Design and collapse"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/back-home-tritons-are-brought-back-to-valletta-fountain.655800",
+        "desc": "Restoration of the bronze"
+      },
+      {
+        "label": "CE Installations",
+        "url": "https://ceinstallations.com.mt/portfolio-item/tritoni/",
+        "desc": "Opening ceremony"
+      },
+      {
+        "label": "TVMnews",
+        "url": "https://tvmnews.mt/en/news/watch-what-happened-to-the-column-which-was-in-the-middle-of-triton-fountain/",
+        "desc": "Why old photographs look different"
+      }
     ]
   },
   "facilities": {
@@ -440,20 +483,64 @@
   },
   "transportGuide": {
     "title": "Getting to Tritons' Fountain — Step by Step",
-    "subtitle": "The fountain sits right at the Valletta bus terminus, just outside the City Gate.",
-    "airport": { "name": "From Malta International Airport (MLA)", "steps": ["Take the direct airport bus (route X4) to the Valletta terminus — about 40 minutes.", "Taxis and ride-hailing apps cover the same trip in roughly 20–25 minutes.", "From the terminus, the fountain is a 1-minute walk through the main square."] },
-    "public": { "name": "By Public Bus", "steps": ["Almost every route on Malta terminates at the Valletta bus terminus.", "Buy a tallinja card or use contactless payment before boarding.", "The fountain is the first thing you see as you step into the square."] },
-    "taxi": { "name": "By Taxi / Ride-Hailing", "steps": ["Licensed white taxis and app-based services can drop you at the City Gate.", "Ask the driver for 'Valletta City Gate' or 'Tritons Fountain'.", "There is a designated set-down point at the edge of the square."] },
-    "parking": { "name": "By Car & Parking", "steps": ["Driving into Valletta is restricted; park at a public car park outside the walls (MCP / Mateo Falcón).", "From the car park it is a short walk to the square.", "Avoid on-street parking in Floriana during peak hours."] }
+    "subtitle": "The square is in Floriana. For bus timetables, search for Valletta.",
+    "airport": {
+      "name": "From the airport",
+      "steps": [
+        "Choose a service to Valletta.",
+        "Check where it stops on your travel date.",
+        "Confirm the destination before boarding."
+      ]
+    },
+    "public": {
+      "name": "Finding your return bus",
+      "steps": [
+        "Note the stop code when you arrive.",
+        "Check the departure board for your return route.",
+        "Follow the signs to the indicated stand."
+      ]
+    },
+    "taxi": {
+      "name": "By Taxi / Ride-Hailing",
+      "steps": [
+        "Licensed white taxis and app-based services can drop you at the City Gate.",
+        "Ask the driver for 'Valletta City Gate' or 'Tritons Fountain'.",
+        "There is a designated set-down point at the edge of the square."
+      ]
+    },
+    "parking": {
+      "name": "By Car & Parking",
+      "steps": [
+        "Driving into Valletta is restricted; park at a public car park outside the walls (MCP / Mateo Falcón).",
+        "From the car park it is a short walk to the square.",
+        "Avoid on-street parking in Floriana during peak hours."
+      ]
+    }
   },
   "stories": {
     "title": "Stories, Symbolism & Heritage",
     "subtitle": "Beyond the bronze and water, the fountain carries decades of Maltese memory.",
     "items": [
-      { "id": "myth", "title": "The Tritons of Myth", "content": "In Greek myth, Tritons were messenger-gods of the sea with the body of a fish and the torso of a man. Sculptor Vincent Apap reimagined three of them heaving up a great shell-shaped basin — a nod to Malta's enduring bond with the Mediterranean." },
-      { "id": "independence", "title": "A Symbol of Independence", "content": "Unveiled in 1959, the fountain rose as Malta moved toward self-government and, later, full independence in 1964. For many Maltese it became an emblem of national identity." },
-      { "id": "gate", "title": "Guardian of the City Gate", "content": "For generations the fountain has been the threshold between the modern city and the fortified old town of Valletta, a UNESCO World Heritage Site since 1980." },
-      { "id": "restore", "title": "The 2017–2018 Restoration", "content": "A full restoration stripped decades of grime, repaired the bronze, and returned the square to pedestrians — a transformation locals still talk about." }
+      {
+        "id": "myth",
+        "title": "The Tritons of Myth",
+        "content": "In Greek myth, Tritons were messenger-gods of the sea with the body of a fish and the torso of a man. Sculptor Vincent Apap reimagined three of them heaving up a great shell-shaped basin — a nod to Malta's enduring bond with the Mediterranean."
+      },
+      {
+        "id": "basin",
+        "title": "Why old photographs look different",
+        "content": "The upper basin collapsed in 1978. When it was put back in 1986, a bronze column was added between the figures to help carry its weight."
+      },
+      {
+        "id": "gate",
+        "title": "Guardian of the City Gate",
+        "content": "For generations the fountain has been the threshold between the modern city and the fortified old town of Valletta, a UNESCO World Heritage Site since 1980."
+      },
+      {
+        "id": "restore",
+        "title": "The gap between the Tritons",
+        "content": "During the 2017–18 restoration, an internal frame replaced the central column. Look beneath the rim and you can see daylight between the three figures again. The restored fountain and square were inaugurated on 12 January 2018."
+      }
     ]
   }
 }

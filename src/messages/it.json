@@ -1,4 +1,8 @@
 {
+  "homeMeta": {
+    "title": "Fontana dei Tritoni a Malta | Storia e terminal di Valletta",
+    "description": "Trova la Fontana dei Tritoni a Floriana, accanto al terminal degli autobus di Valletta. Scopri chi la progettò e perché nelle vecchie foto compare una colonna."
+  },
   "meta": {
     "title": "Fontana dei Tritoni Valletta — Guida gratuita 24/7, storia e foto",
     "description": "Visita gratuita e aperta 24/7 alla Fontana dei Tritoni presso la Porta della Città di La Valletta, Malta. Storia, migliori scatti, illuminazione notturna, cosa vedere e come arrivare."
@@ -21,8 +25,8 @@
     "mapsLink": "https://maps.app.goo.gl/Fm5kTdRDa9nBYwtY6"
   },
   "intro": {
-    "title": "Scopri la Fontana dei Tritoni",
-    "description": "La Fontana dei Tritoni è uno dei monumenti più famosi di Malta, situata nella piazza fuori dalla Porta della Città di La Valletta, a Floriana. Questa magnifica fontana in bronzo, costruita nel 1959 e progettata dallo scultore Vincent Apap, presenta tre Tritoni mitologici che sorreggono un enorme bacino, a simboleggiare il profondo legame di Malta con il mare.",
+    "title": "Dove si trova la Fontana dei Tritoni?",
+    "description": "Sul bus leggi Valletta e sulla mappa Il-Furjana? Sei nella zona giusta. La Fontana dei Tritoni si trova a Floriana, in Piazza dei Tritoni, appena fuori dalla City Gate di Valletta. Cerca le tre figure di bronzo che reggono un’unica grande vasca.",
     "visitGuide": {
       "title": "Consigli per la Visita",
       "items": [
@@ -47,7 +51,7 @@
       {
         "id": "history",
         "title": "Contesto Storico",
-        "content": "La Fontana dei Tritoni è stata costruita nel 1959, progettata dal famoso scultore maltese Vincent Apap e dal disegnatore Victor Anastasi. È stata costruita per decorare il nuovo capolinea degli autobus ed è diventata rapidamente un simbolo dell'indipendenza e dell'identità nazionale di Malta."
+        "content": "La fontana fu completata nel maggio 1959. La piazza aveva già ospitato carrozze, tram e autobus."
       },
       {
         "id": "layout",
@@ -108,13 +112,13 @@
   "transport": {
     "title": "Come Arrivare",
     "fromCenter": "Dal Centro di La Valletta",
-    "fromCenterDesc": "A solo 1 minuto a piedi fuori dalla Porta della Città di La Valletta per raggiungere la piazza della fontana.",
+    "fromCenterDesc": "Fuori dalla City Gate cerca la grande vasca sopra le tre figure di bronzo.",
     "fromStation": "Dal Capolinea degli Autobus",
-    "fromStationDesc": "Il capolinea principale degli autobus di La Valletta è adiacente alla fontana, dove fermano quasi tutti gli autobus diretti alla capitale.",
+    "fromStationDesc": "Le fermate sono accanto alla piazza. Usa l’attraversamento pedonale più vicino.",
     "fromAirport": "Dall'Aeroporto",
-    "fromAirportDesc": "Autobus diretti dall'aeroporto sono disponibili per il capolinea di La Valletta.",
+    "fromAirportDesc": "Consulta Malta Public Transport per i collegamenti con Valletta nel giorno del viaggio. Controlla la destinazione sul bus prima di salire.",
     "publicTransport": "Trasporto Pubblico",
-    "publicTransportDesc": "Le linee di autobus da tutta Malta hanno servizi per il capolinea di La Valletta.",
+    "publicTransportDesc": "Controlla sia il numero della linea sia la direzione.",
     "walking": "A Piedi",
     "walkingDesc": "La piazza è ampia e pianeggiante, rendendola molto adatta per camminare fino alla Porta della Città.",
     "driving": "In Auto",
@@ -330,15 +334,15 @@
     "text": "La Fontana dei Tritoni è un importante punto di riferimento e monumento pubblico a Malta. La struttura è regolarmente mantenuta e gestita dai dipartimenti municipali e dalle autorità per il patrimonio competenti per garantire le sue condizioni incontaminate come simbolo nazionale."
   },
   "entity": {
-    "aboutHeading": "Informazioni sulla Fontana dei Tritoni",
-    "aboutText": "Benvenuti alla Fontana dei Tritoni, ampiamente riconosciuta come la Fontana dei Tritoni centrale. Situata nel cuore di Floriana, Malta, questo monumento è la porta principale per i viaggiatori che entrano nella storica capitale La Valletta.",
+    "aboutHeading": "La fontana e il capolinea",
+    "aboutText": "La piazza era già un capolinea degli autobus quando la fontana fu completata nel maggio 1959. Nelle vecchie foto gli autobus girano intorno al monumento. Oggi la piazza è pedonale e le fermate sono a fianco.",
     "breadcrumbRoot": "Fontana dei Tritoni",
-    "locationHeading": "Posizione e Come Visitare la Fontana dei Tritoni a Floriana",
-    "locationText": "La Fontana dei Tritoni si trova in una piazza pubblica aperta appena fuori la Porta della Città di La Valletta, a Floriana (Il-Furjana), Malta. La piazza è spaziosa, pianeggiante e visitabile gratuitamente a qualsiasi ora.",
-    "landmarksHeading": "Monumenti e Attrazioni intorno alla Fontana dei Tritoni",
-    "landmarksText": "Visitando la Fontana dei Tritoni, i visitatori possono esplorare facilmente i monumenti storici circostanti, tra cui la Porta della Città di La Valletta e la Cattedrale di San Giovanni.",
-    "historyHeading": "Storia e Importanza della Fontana dei Tritoni",
-    "historyText": "Progettata dallo scultore maltese Vincent Apap e completata nel 1959, la Fontana dei Tritoni è diventata rapidamente un simbolo dell'indipendenza e dell'identità nazionale di Malta, e oggi custodisce l'ingresso alla città vecchia di La Valletta, patrimonio UNESCO.",
+    "locationHeading": "Arrivare in autobus",
+    "locationText": "Scegli Valletta Bus Terminal come destinazione. Dalla fermata di arrivo segui le indicazioni pedonali per City Gate. La fontana è nella piazza prima dell’ingresso.",
+    "landmarksHeading": "Trovare la fermata per il ritorno",
+    "landmarksText": "Cerca sul tabellone delle partenze la linea e la destinazione, poi confronta il codice della banchina con quello sulla palina. La fermata di arrivo potrebbe servire un’altra linea.",
+    "historyHeading": "Chi progettò la fontana?",
+    "historyText": "Nel 1953 Malta bandì un concorso per una fontana al capolinea. Lo scultore Vincent Apap modellò in gesso i tre Tritoni. Victor Anastasi progettò la base in travertino e il sistema idraulico.",
     "officialPortalPrefix": "Per aggiornamenti ufficiali e informazioni turistiche, visita il",
     "officialPortalLabel": "Portale Ufficiale del Turismo di Malta"
   },
@@ -353,17 +357,56 @@
       { "question": "Cosa c'è da vedere vicino alla Fontana dei Tritoni?", "answer": "Accanto si trova la Porta della Città di La Valletta, e a breve passeggiata ci sono la Cattedrale di San Giovanni, i Giardini Upper Barrakka e Piazza della Repubblica a La Valletta." },
       { "question": "Ci sono spiagge vicino alla Fontana dei Tritoni e a La Valletta?", "answer": "La Valletta è una città fortificata con costa rocciosa, non spiagge sabbiose. Per nuotare, i punti più vicini sono il lungomare di Sliema e Exiles Bay (un breve traghetto o passeggiata dall'altro lato del porto); spiagge sabbiose più ampie come St. Julian's, Mellieħa e Golden Bay sono raggiungibili in autobus." },
       { "question": "Qual è il momento migliore per visitare e fotografare la Fontana dei Tritoni?", "answer": "La piazza è a cielo aperto: l'ora d'oro e l'ora blu regalano la luce più calda sui Tritoni di bronzo, mentre dopo il tramonto la fontana è illuminata e riflessa nell'acqua — ideale per foto notturne. I mattini sono i più tranquilli." }
+    ],
+    "visitQuestions": [
+      {
+        "question": "Per il ritorno posso salire dove sono sceso?",
+        "answer": "Controlla prima le partenze. Cerca il numero della linea e la destinazione finale, poi il codice della banchina. Calcola il tempo per raggiungerla."
+      },
+      {
+        "question": "Perché si citano sia il 1959 sia il 2018?",
+        "answer": "I lavori originali finirono nel maggio 1959. La cerimonia del 12 gennaio 2018 celebrò il restauro della fontana e della piazza."
+      },
+      {
+        "question": "Che fine ha fatto la colonna delle vecchie foto?",
+        "answer": "Aggiunta nel 1986 dopo il crollo della vasca nel 1978, è stata sostituita da un sostegno interno che lascia libero lo spazio fra i Tritoni."
+      }
     ]
   },
   "sources": {
-    "title": "Fonti e Riferimenti Ufficiali",
-    "subtitle": "Riferimenti governativi e del patrimonio autorevoli per la Fontana dei Tritoni e Malta.",
+    "title": "Fonti e approfondimenti",
+    "subtitle": "Fontana dei Tritoni a Malta | Storia e terminal di Valletta",
     "items": [
-      { "label": "Governo di Malta", "url": "https://www.gov.mt/", "desc": "Il portale ufficiale del Governo di Malta." },
-      { "label": "Visit Malta (Ente Ufficiale per il Turismo)", "url": "https://www.visitmalta.com/en/", "desc": "Le informazioni ufficiali per i visitatori dell'autorità nazionale del turismo di Malta." },
-      { "label": "Consiglio Locale di Floriana", "url": "https://localgovernment.gov.mt/", "desc": "Servizi comunali e del consiglio locale per la zona di Floriana." },
-      { "label": "Sovrintendenza ai Beni Culturali", "url": "https://schmalta.mt/", "desc": "L'ente nazionale maltese responsabile della protezione del patrimonio culturale." },
-      { "label": "Autorità di Pianificazione", "url": "https://www.pa.org.mt/", "desc": "L'autorità che regola la pianificazione e lo sviluppo a Malta." }
+      {
+        "label": "Fonderia Artistica Ferdinando Marinelli",
+        "url": "https://www.fonderiamarinelli.it/en/malta-fashion-tritons-fountain/",
+        "desc": "Chi progettò la fontana?"
+      },
+      {
+        "label": "Malta Public Transport",
+        "url": "https://www.publictransport.com.mt/busterminalaroundmalta/",
+        "desc": "Terminal di Valletta"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/project-to-restore-triton-fountain-hits-a-big-snag.607949",
+        "desc": "Progetto e crollo"
+      },
+      {
+        "label": "Times of Malta",
+        "url": "https://timesofmalta.com/article/back-home-tritons-are-brought-back-to-valletta-fountain.655800",
+        "desc": "Restauro dei bronzi"
+      },
+      {
+        "label": "CE Installations",
+        "url": "https://ceinstallations.com.mt/portfolio-item/tritoni/",
+        "desc": "Inaugurazione"
+      },
+      {
+        "label": "TVMnews",
+        "url": "https://tvmnews.mt/en/news/watch-what-happened-to-the-column-which-was-in-the-middle-of-triton-fountain/",
+        "desc": "Perché nelle vecchie foto c’è una colonna?"
+      }
     ]
   },
   "facilities": {
@@ -440,20 +483,64 @@
   },
   "transportGuide": {
     "title": "Come arrivare a Fontana dei Tritoni — passo dopo passo",
-    "subtitle": "La fontana si trova proprio al terminal bus di La Valletta, appena fuori la Porta della Città.",
-    "airport": { "name": "Dall'Aeroporto Internazionale di Malta (MLA)", "steps": ["Prendi l'autobus diretto per l'aeroporto (linea X4) per il terminal di La Valletta — circa 40 minuti.", "Taxi e app di ride-hailing coprono lo stesso tragitto in circa 20–25 minuti.", "Dal terminal, la fontana è a 1 minuto a piedi attraverso la piazza principale."] },
-    "public": { "name": "In autobus pubblico", "steps": ["Quasi ogni linea a Malta termina al terminal bus di La Valletta.", "Compra una tallinja card o usa il pagamento contactless prima di salire.", "La fontana è la prima cosa che vedi entrando in piazza."] },
-    "taxi": { "name": "In taxi / ride-hailing", "steps": ["Taxi bianchi autorizzati e servizi app possono lasciarti alla Porta della Città.", "Chiedi all'autista 'Porta della Città di La Valletta' o 'Tritons Fountain'.", "C'è un punto di discesa designato al limite della piazza."] },
-    "parking": { "name": "In auto e parcheggio", "steps": ["Guidare dentro La Valletta è limitato; parcheggia in un parcheggio pubblico fuori le mura (MCP / Mateo Falcón).", "Dal parcheggio è una breve passeggiata fino alla piazza.", "Evita la sosta su strada a Floriana nelle ore di punta."] }
+    "subtitle": "La piazza è a Floriana. Per gli orari cerca Valletta.",
+    "airport": {
+      "name": "Dall’aeroporto",
+      "steps": [
+        "Scegli una corsa per Valletta.",
+        "Controlla le fermate previste per la data del viaggio.",
+        "Verifica la destinazione prima di salire."
+      ]
+    },
+    "public": {
+      "name": "Trovare la fermata per il ritorno",
+      "steps": [
+        "Prendi nota del codice della fermata di arrivo.",
+        "Cerca la linea di ritorno sul tabellone delle partenze.",
+        "Segui le indicazioni per la banchina assegnata."
+      ]
+    },
+    "taxi": {
+      "name": "In taxi / ride-hailing",
+      "steps": [
+        "Taxi bianchi autorizzati e servizi app possono lasciarti alla Porta della Città.",
+        "Chiedi all'autista 'Porta della Città di La Valletta' o 'Tritons Fountain'.",
+        "C'è un punto di discesa designato al limite della piazza."
+      ]
+    },
+    "parking": {
+      "name": "In auto e parcheggio",
+      "steps": [
+        "Guidare dentro La Valletta è limitato; parcheggia in un parcheggio pubblico fuori le mura (MCP / Mateo Falcón).",
+        "Dal parcheggio è una breve passeggiata fino alla piazza.",
+        "Evita la sosta su strada a Floriana nelle ore di punta."
+      ]
+    }
   },
   "stories": {
     "title": "Storie, simbolismo e patrimonio",
     "subtitle": "Oltre il bronzo e l'acqua, la fontana custodisce decenni di memoria maltese.",
     "items": [
-      { "id": "myth", "title": "I Tritoni del mito", "content": "Nella mitologia greca, i Tritoni erano divinità messaggere del mare, con corpo di pesce e torso umano. Lo scultore Vincent Apap ne immaginò tre che sollevano una grande conchiglia — un omaggio al legame duraturo di Malta con il Mediterraneo." },
-      { "id": "independence", "title": "Simbolo di indipendenza", "content": "Inaugurata nel 1959, la fontana sorse mentre Malta andava verso l'autogoverno e, poi, la piena indipendenza nel 1964. Per molti maltesi divenne un emblema dell'identità nazionale." },
-      { "id": "gate", "title": "Custode della Porta della Città", "content": "Per generazioni la fontana è stata la soglia tra la città moderna e la vecchia città fortificata di La Valletta, Patrimonio dell'Umanità UNESCO dal 1980." },
-      { "id": "restore", "title": "Il restauro 2017–2018", "content": "Un restauro completo ha rimosso decenni di sporcizia, riparato il bronzo e restituito la piazza ai pedoni — un cambiamento di cui i locali parlano ancora." }
+      {
+        "id": "myth",
+        "title": "I Tritoni del mito",
+        "content": "Nella mitologia greca, i Tritoni erano divinità messaggere del mare, con corpo di pesce e torso umano. Lo scultore Vincent Apap ne immaginò tre che sollevano una grande conchiglia — un omaggio al legame duraturo di Malta con il Mediterraneo."
+      },
+      {
+        "id": "basin",
+        "title": "Perché nelle vecchie foto c’è una colonna?",
+        "content": "Nel 1978 la vasca superiore crollò. Quando fu rimontata nel 1986, tra le figure venne aggiunta una colonna di bronzo per sostenerne il peso."
+      },
+      {
+        "id": "gate",
+        "title": "Custode della Porta della Città",
+        "content": "Per generazioni la fontana è stata la soglia tra la città moderna e la vecchia città fortificata di La Valletta, Patrimonio dell'Umanità UNESCO dal 1980."
+      },
+      {
+        "id": "restore",
+        "title": "Lo spazio fra i Tritoni",
+        "content": "Durante il restauro del 2017–2018 una struttura interna ha sostituito la colonna centrale. Sotto il bordo della vasca si vede di nuovo il cielo tra le figure. La fontana e la piazza restaurate sono state inaugurate il 12 gennaio 2018."
+      }
     ]
   }
 }
